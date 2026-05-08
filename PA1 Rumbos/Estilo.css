@@ -1,0 +1,144 @@
+body{
+    margin:0;
+    padding:20px;
+    font-family:Arial;
+    background:#e5e5e5;
+}
+
+.contenedor{
+    width:850px;
+    margin:auto;
+    padding:20px;
+
+    background-image:url("fondo.jpg");
+
+    border:1px solid gray;
+}
+
+header{
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+}
+
+.logo{
+    width:120px;
+
+    border-radius:50%;
+}
+
+h1{
+    color:#22aaf2;
+
+    font-size:55px;
+
+    text-shadow:3px 3px 5px gray;
+}
+
+.autor{
+    text-align:right;
+
+    font-weight:bold;
+}
+
+h2{
+    margin-top:35px;
+
+    font-style:italic;
+
+    text-decoration:underline;
+}
+
+.texto{
+    line-height:1.5;
+
+    font-size:20px;
+}
+
+.cards{
+    display:flex;
+
+    gap:15px;
+
+    margin-top:20px;
+}
+
+.card{
+    background:#f2f2f2;
+
+    border:3px solid #666;
+
+    padding:10px;
+
+    flex:1;
+
+    min-height:450px;
+}
+
+.titulo{
+    color:white;
+
+    padding:10px;
+
+    text-align:center;
+
+    font-weight:bold;
+}
+
+.naranja{
+    background:#e65d2f;
+}
+
+.azul{
+    background:#0c7adf;
+}
+
+.verde{
+    background:#72b51b;
+}
+
+.card p{
+    font-size:18px;
+
+    line-height:1.4;
+
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+.card img{
+    width:150px;
+
+    display:block;
+
+    margin:auto;
+
+    margin-top:20px;
+}
+
+.imagen-casa{
+    text-align:center;
+
+    margin-top:30px;
+}
+
+.imagen-casa img{
+    width:500px;
+}
+
+.resumen{
+    background:white;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    margin-top:20px;
+
+    text-align:center;
+
+    font-size:20px;
+
+    box-shadow:2px 2px 5px gray;
+}
